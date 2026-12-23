@@ -1,17 +1,19 @@
 import Header from "./components/header.js";
 import Welcome from "./components/welcome.js";
-import Habilidades from "./components/habilidades.js";
 import Projects from "./components/projects.js";
-
+import Habilidades from "./components/habilidades.js";
+import Contato from "./components/contato.js";
 
 export default function Home() {
   return (
-    <main className="main">
-      <Header></Header>
-      <Welcome></Welcome>
-      <Habilidades></Habilidades>
-      <Projects></Projects>
-    </main>
+    <>
+      <Header />
+      <main>
+        <Welcome />
+        <Projects />
+        <Habilidades />
+        <Contato />
+      </main>
+    </>
   );
 }
-
