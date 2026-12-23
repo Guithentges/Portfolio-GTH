@@ -7,12 +7,11 @@ export default function Welcome() {
     <section id="inicio" className="largura abertura">
       <div className="abertura-texto">
         <h1>
-          Oi, eu sou <span>Guilherme Hentges</span> e tiro ideias do papel com código.
+          Oi, eu sou <span>Guilherme Hentges</span>.
         </h1>
         <p>
-          Sou desenvolvedor full-stack em Recife e estudo Ciência da Computação na Unicap. Já ajudei
-          a criar um app que ensina francês sem internet, um sistema de vendas para lanchonetes e o
-          site de uma barbearia em Olinda.
+          Sou desenvolvedor full-stack em Recife e estudo Ciência da Computação na Universidade
+          Católica de Pernambuco.
         </p>
         <p>Tem um projeto, uma vaga ou só uma ideia? Me conta.</p>
         <div className="acoes">
