@@ -1,32 +1,19 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Geist } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const texto = Geist({ variable: "--font-texto", subsets: ["latin"] });
+const titulo = Bricolage_Grotesque({ variable: "--font-titulo", subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfólio",
-  description: "Portfólio de Guilherme Tavares Hentges",
+  title: "Guilherme Hentges | Desenvolvedor full-stack em Recife",
+  description:
+    "Portfólio de Guilherme Hentges, desenvolvedor full-stack em Recife. Sites, aplicativos e sistemas, com projetos reais e contato direto pelo WhatsApp.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'></link>
-      </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="pt-BR" className={`${texto.variable} ${titulo.variable}`}>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

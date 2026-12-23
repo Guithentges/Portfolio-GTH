@@ -44,6 +44,9 @@ export default function JogoForca() {
   const [palavra] = useState(
     palavras[numeroAleatorio(0, palavras.length - 1)].toUpperCase()
   );
+  // A palavra é sorteada: só mostra o jogo no navegador, para não divergir do HTML do servidor.
+  const [pronto, setPronto] = useState(false);
+  useEffect(() => setPronto(true), []);
   const [acertos, setAcertos] = useState([]);
   const [erros, setErros] = useState([]);
   const [resultado, setResultado] = useState("");
@@ -100,6 +103,8 @@ export default function JogoForca() {
   function reset() {
     window.location.reload();
   }
+
+  if (!pronto) return <div className="forca-main" />;
 
   return (
     <div className="forca-main">
